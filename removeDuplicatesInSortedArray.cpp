@@ -1,12 +1,13 @@
 #include<iostream>
 
 int removeDuplicates(int (&A)[], int size){
-    int a[size], j = 0;
-    for (int i = 0; i < size-1; i++){
+    int j = 0;
+    for (int i = 0; i < size - 1; i++){
         if(A[i] != A[i+1]){
-            a[j++] = A[i];
+            A[j++] = A[i];
         }
     }
+    A[j++] = A[size - 1];
     return j;
 }
 
